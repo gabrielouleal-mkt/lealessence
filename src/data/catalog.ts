@@ -13,7 +13,7 @@ import sabahAlWard from "@/assets/sabah-al-ward.jpg.asset.json";
 export const LOGO_URL = logoAsset.url;
 export const ABOUT_IMAGE_URL = aboutAsset.url;
 
-export const WHATSAPP_NUMBER = "5545920025156";
+export const WHATSAPP_NUMBER = "5545984041115";
 
 export function whatsappLink(message: string) {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;

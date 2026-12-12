@@ -32,6 +32,7 @@ export type Database = {
           stock: number | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           alternative_image?: string | null
           available?: boolean | null
@@ -74,6 +75,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
@@ -91,9 +93,9 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      claim_store_owner: { Args: never; Returns: boolean }
-      is_store_admin: { Args: never; Returns: boolean }
-      is_store_owner: { Args: never; Returns: boolean }
+      claim_store_owner: { Args: Record<PropertyKey, never>; Returns: boolean }
+      is_store_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
+      is_store_owner: { Args: Record<PropertyKey, never>; Returns: boolean }
     }
     Enums: {
       app_role: "admin"
